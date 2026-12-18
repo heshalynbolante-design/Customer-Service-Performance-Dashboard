@@ -1,6 +1,6 @@
 # Customer Service Performance Dashboard (Interactive Dashboard Creation Using MS Excel)
 
-![Sales Performance Dashboard](Screenshot%202026-12-14%14231525.png)
+![Customer Service Performance Dashboard](Screenshot%202026-12-14%20231525.png)
 
 ## Project Objective
 The objective of this project is to analyze customer service performance by monitoring ticket volume, customer satisfaction, first contact resolution, reopened cases, and resolution time. The dashboard helps identify service trends and areas for operational improvement.
